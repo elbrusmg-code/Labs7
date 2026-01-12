@@ -1,0 +1,14 @@
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\LabsTaskTodoList\bin\Debug\net10.0\LabsTaskTodoList.exe
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\LabsTaskTodoList\bin\Debug\net10.0\LabsTaskTodoList.deps.json
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\LabsTaskTodoList\bin\Debug\net10.0\LabsTaskTodoList.runtimeconfig.json
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\LabsTaskTodoList\bin\Debug\net10.0\LabsTaskTodoList.dll
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\LabsTaskTodoList\bin\Debug\net10.0\LabsTaskTodoList.pdb
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\LabsTaskTodoList\obj\Debug\net10.0\LabsTaskTodoList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\LabsTaskTodoList\obj\Debug\net10.0\LabsTaskTodoList.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\LabsTaskTodoList\obj\Debug\net10.0\LabsTaskTodoList.AssemblyInfo.cs
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\LabsTaskTodoList\obj\Debug\net10.0\LabsTaskTodoList.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\LabsTaskTodoList\obj\Debug\net10.0\LabsTaskTodoList.dll
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\LabsTaskTodoList\obj\Debug\net10.0\refint\LabsTaskTodoList.dll
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\LabsTaskTodoList\obj\Debug\net10.0\LabsTaskTodoList.pdb
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\LabsTaskTodoList\obj\Debug\net10.0\LabsTaskTodoList.genruntimeconfig.cache
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\LabsTaskTodoList\obj\Debug\net10.0\ref\LabsTaskTodoList.dll

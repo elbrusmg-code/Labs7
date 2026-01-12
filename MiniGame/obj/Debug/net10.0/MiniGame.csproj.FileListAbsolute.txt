@@ -1,0 +1,14 @@
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\MiniGame\bin\Debug\net10.0\MiniGame.exe
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\MiniGame\bin\Debug\net10.0\MiniGame.deps.json
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\MiniGame\bin\Debug\net10.0\MiniGame.runtimeconfig.json
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\MiniGame\bin\Debug\net10.0\MiniGame.dll
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\MiniGame\bin\Debug\net10.0\MiniGame.pdb
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\MiniGame\obj\Debug\net10.0\MiniGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\MiniGame\obj\Debug\net10.0\MiniGame.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\MiniGame\obj\Debug\net10.0\MiniGame.AssemblyInfo.cs
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\MiniGame\obj\Debug\net10.0\MiniGame.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\MiniGame\obj\Debug\net10.0\MiniGame.dll
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\MiniGame\obj\Debug\net10.0\refint\MiniGame.dll
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\MiniGame\obj\Debug\net10.0\MiniGame.pdb
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\MiniGame\obj\Debug\net10.0\MiniGame.genruntimeconfig.cache
+C:\Users\User\OneDrive\Documentos\codeacademy\LabsTask7\MiniGame\obj\Debug\net10.0\ref\MiniGame.dll

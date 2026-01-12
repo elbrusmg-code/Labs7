@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="LabsTask7/LabsTask7.csproj" />
+  <Project Path="LabsTaskTodoList/LabsTaskTodoList.csproj" Id="5a384ab6-aae7-47d7-af82-023f0c18a1d9" />
+  <Project Path="MiniGame/MiniGame.csproj" Id="0ede9051-338d-4a68-b7ba-046cc8934299" />
+</Solution>
